@@ -20,7 +20,7 @@ Evolução do [Calthon1]([https://github.com/0carinha/Caltthon1]), que pedia um 
 ## Como rodar
 
 1. Instale o [Python 3](https://www.python.org/downloads/)
-2. Baixe o arquivo `calthon2.py`
+2. Baixe o arquivo `caltthon2.py`
 3. No terminal, dentro da pasta do arquivo, execute:
 
 ```
